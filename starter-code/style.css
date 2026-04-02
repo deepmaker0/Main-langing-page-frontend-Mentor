@@ -1,0 +1,339 @@
+body, html {
+    background-color: #FAFAFA;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+.logo {
+    margin: 80px 80px 0 80px;
+    display: flex;
+    justify-content: center;
+}
+
+
+
+/* Header code here */
+
+.header {
+    margin: 64px 80px 64px 80px;
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+}
+
+.main-header {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+    width: 448.3px;
+}
+
+.buttons {
+    display: flex;
+    gap: 17px;
+}
+
+.hero-image {
+    width: 394px;
+    height: 303px;
+}
+
+
+
+/* Main section code here */
+
+.main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 64px;
+    margin: 56px 80px 72px 80px;
+}
+
+.pill {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.line {
+    background-color: #D1D1DF;
+    width: 1px;
+    height: 80px;
+    border: 0;
+}
+
+.main-image {
+    display: flex;
+    justify-content: center;
+    height: 256px;
+    gap: 32px;
+}
+
+.main-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+    text-align: center;
+    width: 544px;
+}
+
+.main-title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+img {
+    border-radius: 10px;
+}
+
+
+
+/* Footer code here */
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.numberTwo {
+    position: absolute;
+}
+
+.footerText {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(/assets/desktop/image-footer.jpg);
+    background-color: #4D96A9;
+    background-blend-mode: overlay;
+    background-size: cover;
+    width: 100%;
+    background-repeat: no-repeat;
+    gap: 64px;
+    padding: 112px 80px 112px 80px;
+    margin-top: 108px;
+    color: #FFFFFF;
+}
+
+
+
+/* Styling buttons */
+
+.button {
+    padding: 16px 40px;
+    border: 0;
+    border-radius: 29px;
+}
+
+.number {
+    color: #87879D;
+    background-color: #FAFAFA;
+    font-family: "Red Hat Display", sans-serif;
+    font-weight: 900;
+    font-size: 16px;
+    border: 1px solid #D1D1DF ;
+}
+
+.button-cyan {
+    background-color: #4D96A9;
+    color: #4D96A9;
+    font-family: "Red Hat Display", sans-serif;
+    font-weight: 900;
+    font-size: 16px;
+    color: #FAFAFA;
+}
+
+.cyan {
+    color: #8FE3F9;
+}
+
+.button-purple {
+    background-color: #855FB1;
+    color: #D9B8FF;
+    font-family: "Red Hat Display", sans-serif;
+    font-weight: 900;
+    font-size: 16px;
+    color: #FAFAFA;
+}
+
+.number {
+    border-radius: 999px;
+    width: 56px;
+    height: 56px;
+}
+
+
+
+/* Styling tags */
+
+h1, h2, h3, p {
+    margin: 0;
+}
+
+h1 {
+    font-family: "Red Hat Display", sans-serif;
+    font-weight: 900;
+    font-size: 64px;
+    color: #28283D;
+}
+
+p {
+    font-family: "Red Hat Display", sans-serif;
+    font-size: 18px;
+    color: #87879D;
+}
+
+h2 {
+    font-family: "Red Hat Display", sans-serif;
+    font-weight: 800;
+    font-size: 40px;
+}
+
+h3 {
+    font-family: "Red Hat Display", sans-serif;
+    font-weight: 800;
+    font-size: 16px;
+    color: #4D96A9;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.footerP {
+    font-family: "Red Hat Display", sans-serif;
+    color: #FAFAFA;
+    width: 355px;
+}
+
+/* Media queries here */
+
+@media (min-width: 768px) {
+    .hero-image-tablet {
+        display: none;
+    }
+    .hero-image-mobile {
+        display: none;
+    }    
+}
+
+@media (max-width: 768px) {
+    .hero-image {
+        display: none;
+    }
+    .hero-image-tablet {
+        width: 820px;
+    }    
+    .header {
+        flex-direction: column;
+        align-items: center;
+    }
+    .main-image {
+        height: 160px;
+    }
+    .footerText {
+        flex-direction: column;
+        text-align: center;
+        gap: 24px;
+        background-image: url(/assets/tablet/image-footer.jpg);
+    }
+    .main-header {
+        width: 100%;
+    }
+    .header {
+        margin: 64px 32px;
+    }
+    .main {
+        margin: 64px 32px;
+    }
+    .main-text {
+        width: 100%;
+    }
+    h1 {
+    font-size: 48px;
+    }
+
+    p {
+    font-size: 16px;
+    }
+
+    h2 {
+    font-size: 36px;
+    }
+
+    h3 {
+    font-size: 16px;
+    }
+}
+
+@media (max-width: 375px) {
+    .main {
+        margin: 10px;
+    }
+    .hero-image {
+        display: none;
+    }
+    .hero-image-tablet {
+        width: 432px;
+    }    
+    .header {
+        flex-direction: column;
+        align-items: center;
+    }
+    .main-image {
+        height: auto;
+    }
+    .footerText {
+        flex-direction: column;
+        text-align: center;
+        gap: 24px;
+        background-image: url(/assets/mobile/image-footer.jpg);
+    }
+    .buttons {
+        flex-direction: column;
+    }
+    .button { 
+        padding: 16px 40px;
+    }
+    .fourImage {
+        width: calc(50% - 8px);
+    }
+    .main {
+        margin: 64px 32px;
+    }
+    .main-text {
+        width: 100%;
+    }
+    .main-image {
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+    .main-header {
+        width: 100%;
+    }
+    .header {
+        margin: 64px 32px;
+    }
+    h1 {
+    font-size: 40px;
+    }
+
+    p {
+    font-size: 16px;
+    }
+
+    h2 {
+    font-size: 32px;
+    }
+
+    h3 {
+    font-size: 16px;
+    }
+}
